@@ -1,6 +1,6 @@
 {
   "name": "jupyterlab-autoversion",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Automatically version jupyter notebooks in JupyterLab",
   "repository": "git@github.com:timkpaine/jupyterlab-autoversion.git",
   "author": "the jupyterlab autoversion authors <t.paine154@gmail.com>",
