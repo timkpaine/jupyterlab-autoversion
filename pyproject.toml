@@ -37,12 +37,17 @@ classifiers = [
 ]
 
 dependencies = [
+    "fsspec>=2023.6.0",
+    "fsspec-rs>=0.5.0",
     "GitPython>=3.1.62",
     "jupyterlab>=4.6.4,<5",
     "nbdime",
 ]
 
 [project.optional-dependencies]
+s3 = [
+    "s3fs",
+]
 develop = [
     "build",
     "bump-my-version",
